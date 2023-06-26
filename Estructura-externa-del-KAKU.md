@@ -1,0 +1,1 @@
+Las caras del robot fueron diseñadas en librecad ()
