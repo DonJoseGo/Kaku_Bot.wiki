@@ -1,6 +1,8 @@
 La elaboración de la PCB pasó por varios cambios antes de su versión final la cual se ve en la siguiente imagen
 
 ![PCB](https://github.com/DonJoseGo/Kaku_Bot/assets/137665646/cf03bdf6-bbce-410e-9e25-4fd55d42b687)
+![image](https://github.com/DonJoseGo/Kaku_Bot/assets/133617253/b09c43a1-7033-4d92-ab28-d0ede6194464)
+
 
 # Errores
 Por demoras en la realización de la PCB no se pudo mandar a imprimir a tiempo, por ende se diseño la PCB de manera manual con ayuda de ácido y una plancha para calentar papel termotransferible donde se tenía el circuito para ser realizado en una váquela de cobre.
