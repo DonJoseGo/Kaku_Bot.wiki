@@ -8,6 +8,7 @@ posteriormente se tuvieron que hacer unas correcciones al diseño de la pcb debi
 
 # Resultado final
 La PCB se mando a imprimir en Yahiko, un local ubicado al centro donde fuimos la primera vez pero por demoras en tiempo no pudimos imprimir. Sin embargo así se ve la PCB bien realizada.
+
 ![image](https://github.com/DonJoseGo/Kaku_Bot/assets/133617253/9f2b888f-06b9-4618-8d42-92a4e63a781b)
 
 
